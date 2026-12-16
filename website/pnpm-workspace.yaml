@@ -3,3 +3,5 @@ packages: []
 allowBuilds:
   esbuild: true
   sharp: false
+  # Pages upload does not need workerd's postinstall script.
+  workerd: false
